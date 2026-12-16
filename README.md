@@ -142,3 +142,19 @@ Thumbs.db
   Made with ❤️ by <a href="https://github.com/holleshakilkhan-bit">Shakil Khan</a> · Jessore, Bangladesh 🇧🇩
 </p>
 <p align="center">⭐ Star this repo if it helps you!</p>
+
+---
+
+## 13. ⚡ Useful Git Aliases
+
+Speed up daily work — ekbar set korlei hobe:
+
+```bash
+git config --global alias.st status
+git config --global alias.co checkout
+git config --global alias.br branch
+git config --global alias.cm "commit -m"
+git config --global alias.lg "log --oneline --graph --all"
+```
+
+Then use: `git st`, `git co main`, `git lg` 🚀
